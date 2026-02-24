@@ -2,11 +2,15 @@
 name = "dsa-with-rust"
 version = "0.1.0"
 edition = "2021"
-authors = ["Miguel"]
+authors = ["Miguel <andr-migue@github.com>"]
 description = "A comprehensive library of data structures and algorithms implemented in Rust"
 keywords = ["data-structures", "algorithms", "dsa", "graph", "segment-tree"]
 categories = ["algorithms", "data-structures"]
 readme = "README.md"
+license = "MIT"
+repository = "https://github.com/andr-migue/dsa-with-rust"
+homepage = "https://github.com/andr-migue/dsa-with-rust"
+documentation = "https://docs.rs/dsa-with-rust"
 
 [dependencies]
 
