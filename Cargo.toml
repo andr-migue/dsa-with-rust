@@ -8,9 +8,6 @@ keywords = ["data-structures", "algorithms", "dsa", "graph", "segment-tree"]
 categories = ["algorithms", "data-structures"]
 readme = "README.md"
 license = "MIT"
-repository = "https://github.com/andr-migue/dsa-with-rust"
-homepage = "https://github.com/andr-migue/dsa-with-rust"
-documentation = "https://docs.rs/dsa-with-rust"
 
 [dependencies]
 
